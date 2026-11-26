@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KeyboardXR Support & Troubleshooting</title>
+  <meta name="description" content="Setup and troubleshooting guide for KeyboardXR.">
+  <meta name="theme-color" content="#121316">
+  <link rel="icon" type="image/png" href="store-icon-512.png">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="store-icon-512.png" alt="KeyboardXR logo" width="34" height="34">
+        <span>KeyboardXR</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-label="Toggle navigation">Menu</button>
+      <nav class="nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="support.html">Support</a>
+        <a href="licenses.html">Licenses</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="container legal">
+    <h1>Support &amp; Troubleshooting</h1>
+    <p>KeyboardXR connects your Android phone to your XR headset over Bluetooth HID and local Wi-Fi. Most issues are related to network discovery, Bluetooth pairing, or VRChat OSC settings.</p>
+
+    <h2>Contact</h2>
+    <p>Support contact: <a href="mailto:affyxr@gmail.com">affyxr@gmail.com</a></p>
+
+    <h2>Pairing via QR or LAN</h2>
+    <ul>
+      <li>Ensure both your phone and XR headset are connected to the <strong>same local Wi-Fi network</strong>.</li>
+      <li>Open <strong>KeyboardXR Receiver</strong> on your headset, then tap <strong>Scan QR Code</strong> or <strong>Rescan LAN</strong> in the phone app.</li>
+      <li>If mDNS/UDP discovery is blocked by your router, open <strong>Settings &amp; Setup</strong> in KeyboardXR and enter your headset's local IP address manually.</li>
+      <li>Confirm TCP port <code>18510</code> is not blocked by guest Wi-Fi isolation.</li>
+    </ul>
+
+    <h2>Bluetooth HID Live Typing</h2>
+    <ul>
+      <li>Grant Bluetooth permissions when prompted on Android.</li>
+      <li>Tap <strong>Connect BT</strong> (or open <strong>Settings &amp; Setup &rarr; Pair (120s)</strong>) and select your phone under Bluetooth devices on your XR headset.</li>
+      <li>If a previous pairing becomes stale, forget the device on both ends and pair again.</li>
+    </ul>
+
+    <h2>VRChat OSC Chatbox</h2>
+    <ul>
+      <li>In VRChat on your headset, open the Action Menu (<strong>B / Y</strong>) &rarr; <strong>Options &rarr; OSC &rarr; Enabled</strong>.</li>
+      <li>Verify the OSC port in KeyboardXR Settings matches VRChat's default input port (<code>9000</code>).</li>
+      <li>Make sure your phone is connected to the Receiver on the same Wi-Fi LAN so OSC packets relay locally to the headset.</li>
+    </ul>
+
+    <h2>XR File Transfer</h2>
+    <ul>
+      <li>Both devices must be on the same Wi-Fi network to browse, download, or upload files.</li>
+      <li>Files sent from your phone are saved to <code>Download/KeyboardXR</code> on your XR headset.</li>
+    </ul>
+
+    <h2>Privacy and Data</h2>
+    <p>See the <a href="privacy.html">Privacy Policy</a> for details on local storage, permissions, and deleting app data.</p>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>KeyboardXR</h4>
+        <p>Wireless keyboard, clipboard bridge, VRChat OSC, and local file transfer for Android and XR headsets.</p>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms of Use</a></li>
+          <li><a href="licenses.html">Open-Source Licenses</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Support</h4>
+        <ul>
+          <li><a href="support.html">Support &amp; Troubleshooting</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

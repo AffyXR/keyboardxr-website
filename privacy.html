@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KeyboardXR Privacy Policy</title>
+  <meta name="description" content="Privacy Policy for KeyboardXR (com.keyboardxr.phone and com.keyboardxr.receiver) by AffyXR.">
+  <meta name="theme-color" content="#121316">
+  <link rel="icon" type="image/png" href="store-icon-512.png">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="store-icon-512.png" alt="KeyboardXR logo" width="34" height="34">
+        <span>KeyboardXR</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-label="Toggle navigation">Menu</button>
+      <nav class="nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="support.html">Support</a>
+        <a href="licenses.html">Licenses</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="container legal">
+    <h1>Privacy Policy for KeyboardXR</h1>
+    <p class="meta">
+      <strong>Developer:</strong> AffyXR &nbsp;|&nbsp;
+      <strong>Packages:</strong> <code>com.keyboardxr.phone</code> &amp; <code>com.keyboardxr.receiver</code><br>
+      <strong>Last Updated:</strong> November 26, 2026 &nbsp;|&nbsp;
+      <strong>Contact:</strong> <a href="mailto:affyxr@gmail.com">affyxr@gmail.com</a>
+    </p>
+
+    <h2>1. Summary</h2>
+    <p>KeyboardXR is a local-network and Bluetooth companion utility that lets you type, dictate, sync clipboard snippets, send VRChat OSC messages, and transfer files between your Android phone and your XR headset. KeyboardXR operates <strong>100% locally</strong> over Bluetooth HID and your local Wi-Fi network (LAN) with <strong>zero cloud servers</strong>, <strong>zero user accounts</strong>, <strong>zero analytics or tracking</strong>, and <strong>zero ads</strong>.</p>
+
+    <h2>2. Information &amp; Permissions Used</h2>
+    <ul>
+      <li><strong>Bluetooth &amp; Local Wi-Fi Network:</strong> Used solely to discover and connect directly to your XR headset on the same local network or via Bluetooth HID for live typing, clipboard sync, VRChat OSC relay, and local file transfer. No data is routed through developer or third-party servers.</li>
+      <li><strong>Camera (<code>android.permission.CAMERA</code> on XR Receiver):</strong> Used strictly for scanning local pairing QR codes to establish a direct LAN connection with your phone. Camera frames are processed locally on-device in real time and are never recorded, stored, or transmitted.</li>
+      <li><strong>Microphone (<code>android.permission.RECORD_AUDIO</code> on Phone App):</strong> Used only when you actively enable <strong>Live Mic</strong> voice dictation. Audio is processed by your device's system speech recognition service to convert speech into text for your headset. AffyXR does not record, store, or receive any audio data.</li>
+      <li><strong>System Photo Picker (Custom Wallpapers):</strong> KeyboardXR uses Android's permission-less System Photo Picker (<code>PickVisualMedia</code>) without requesting broad gallery or storage permissions. Any photo or video you choose is copied strictly into the app's private internal storage directory (<code>filesDir</code>) on your device.</li>
+      <li><strong>Clipboard:</strong> Clipboard contents are read or pushed only during an active user session when you tap Push/Pull or enable Clipboard Auto-Sync between your phone and paired XR headset.</li>
+      <li><strong>App Preferences &amp; Local Logs:</strong> Settings such as saved headset IP, accent color, theme mode, wallpaper dim/transparency, and connection diagnostics remain locally on your device and are never uploaded.</li>
+    </ul>
+
+    <h2>3. Data Sharing &amp; Third-Party Services</h2>
+    <p>KeyboardXR does not sell, rent, or share your personal data with AffyXR or any third parties. All typing, clipboard, OSC, and file transfer traffic stays strictly between your phone and your XR headset over Bluetooth or your local Wi-Fi network.</p>
+    <p>If you use Live Mic voice dictation, speech recognition is handled by your Android device's configured system speech provider (such as Google Speech Services) under its own privacy policy.</p>
+
+    <h2>4. Data Retention &amp; Deletion</h2>
+    <ul>
+      <li><strong>Custom Wallpaper:</strong> Tap <strong>Reset</strong> under <em>Settings &amp; Setup &rarr; Theme</em> to immediately delete your imported wallpaper file from private app storage.</li>
+      <li><strong>All App Data:</strong> You can clear all saved preferences and local files anytime via Android <em>Settings &rarr; Apps &rarr; KeyboardXR &rarr; Storage &rarr; Clear storage</em>, or by uninstalling the app.</li>
+    </ul>
+
+    <h2>5. Security</h2>
+    <p>Local Wi-Fi transfers occur directly between your phone and XR headset on your local network. Use KeyboardXR only on trusted local Wi-Fi networks.</p>
+
+    <h2>6. Children's Privacy</h2>
+    <p>KeyboardXR is not directed to children under 13 and does not knowingly collect personal information from children.</p>
+
+    <h2>7. Changes to This Policy</h2>
+    <p>We may update this Privacy Policy from time to time. Any updates will be posted on this page with an updated "Last Updated" date.</p>
+
+    <h2>8. Contact</h2>
+    <p>If you have any questions about this Privacy Policy or KeyboardXR, contact <strong>AffyXR</strong> at <a href="mailto:affyxr@gmail.com">affyxr@gmail.com</a>.</p>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>KeyboardXR</h4>
+        <p>Wireless keyboard, clipboard bridge, VRChat OSC, and local file transfer for Android and XR headsets.</p>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms of Use</a></li>
+          <li><a href="licenses.html">Open-Source Licenses</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Support</h4>
+        <ul>
+          <li><a href="support.html">Support &amp; Troubleshooting</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
